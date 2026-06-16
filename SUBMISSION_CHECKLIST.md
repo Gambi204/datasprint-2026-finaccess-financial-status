@@ -4,12 +4,11 @@ Submission form: https://forms.gle/8HLjZhFePagz6vuE7
 
 Before submitting, fill in:
 
-- Team Name: `TODO`
+- Team Name: `Provenance`
 - Full Names of all Team Members exactly as they should appear on certificates:
-  - `TODO`
-  - `TODO`
-  - `TODO`
-- Public GitHub Repository Link: `TODO`
+  - `Tait Benjamin Lepilal`
+  - `Riungu Emmanuel Mugambi`
+  - `Kimani Peter Njau`
 
 Files to confirm in the public repository:
 
