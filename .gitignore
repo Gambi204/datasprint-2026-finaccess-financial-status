@@ -1,0 +1,9 @@
+.venv/
+node_modules/
+__pycache__/
+.ipynb_checkpoints/
+tmp/
+outputs/models/*.joblib
+*.inspect.ndjson
+~$*
+*.pyc

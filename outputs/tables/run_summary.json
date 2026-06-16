@@ -1,0 +1,189 @@
+{
+  "dataset": {
+    "rows": 20871,
+    "columns": 40,
+    "target_counts": {
+      "Worsened": 10981,
+      "Stayed the same": 5609,
+      "Improved": 4281
+    },
+    "target_share": {
+      "Worsened": 52.61,
+      "Stayed the same": 26.87,
+      "Improved": 20.51
+    },
+    "missing_share_pct": {
+      "county": 0.0,
+      "location_type": 0.0,
+      "Sex": 0.0,
+      "Age": 0.0,
+      "household_size": 0.0,
+      "education_level": 0.0,
+      "marital_status": 0.0,
+      "monthly_income": 0.0,
+      "Savings_formal": 0.0,
+      "Savings_informal": 0.0,
+      "Loan_formal": 0.0,
+      "Loan_informal": 0.0,
+      "defaulted": 0.0,
+      "formal_service_use": 0.0,
+      "mobile_money_access": 0.0
+    },
+    "numeric_summary": {
+      "monthly_income": {
+        "count": 20871.0,
+        "mean": 9702.77,
+        "std": 15423.37,
+        "min": 100.0,
+        "25%": 2500.0,
+        "50%": 5000.0,
+        "75%": 10000.0,
+        "90%": 20000.0,
+        "max": 200000.0
+      },
+      "household_size": {
+        "count": 20871.0,
+        "mean": 4.22,
+        "std": 2.51,
+        "min": 1.0,
+        "25%": 2.0,
+        "50%": 4.0,
+        "75%": 6.0,
+        "90%": 8.0,
+        "max": 20.0
+      },
+      "prodsum1": {
+        "count": 20871.0,
+        "mean": 3.94,
+        "std": 3.23,
+        "min": 0.0,
+        "25%": 1.0,
+        "50%": 3.0,
+        "75%": 6.0,
+        "90%": 8.0,
+        "max": 22.0
+      },
+      "income_per_capita": {
+        "count": 20871.0,
+        "mean": 4069.06,
+        "std": 9395.74,
+        "min": 8.33,
+        "25%": 600.0,
+        "50%": 1400.0,
+        "75%": 3750.0,
+        "90%": 10000.0,
+        "max": 200000.0
+      }
+    }
+  },
+  "best_model": "Target-encoded random forest",
+  "best_weighted_f1": 0.55251955086471,
+  "best_macro_f1": 0.493293614079158,
+  "best_accuracy": 0.5736526946107784,
+  "top_features": [
+    {
+      "feature": "Age",
+      "importance_mean": 0.02230440105327859,
+      "importance_std": 0.004105653772682606
+    },
+    {
+      "feature": "county",
+      "importance_mean": 0.019413555280382383,
+      "importance_std": 0.003434924953671963
+    },
+    {
+      "feature": "financial_health_band",
+      "importance_mean": 0.011641600857320675,
+      "importance_std": 0.0024749270609787867
+    },
+    {
+      "feature": "marital_status",
+      "importance_mean": 0.006330699143984972,
+      "importance_std": 0.001326380798085453
+    },
+    {
+      "feature": "nfhi_11",
+      "importance_mean": 0.005894811123018692,
+      "importance_std": 0.0014944053440284404
+    },
+    {
+      "feature": "nfhi_13",
+      "importance_mean": 0.005417849360145902,
+      "importance_std": 0.002978789803795764
+    },
+    {
+      "feature": "shock_default_combo",
+      "importance_mean": 0.005243861473398323,
+      "importance_std": 0.0012977798785505817
+    },
+    {
+      "feature": "education_level",
+      "importance_mean": 0.0038309934975757493,
+      "importance_std": 0.00182636174743433
+    },
+    {
+      "feature": "savings_channel_mix",
+      "importance_mean": 0.003483943420428695,
+      "importance_std": 0.0015816223288242105
+    },
+    {
+      "feature": "location_type",
+      "importance_mean": 0.0033733630589669605,
+      "importance_std": 0.0017104941803001883
+    },
+    {
+      "feature": "defaulted",
+      "importance_mean": 0.0033182514742922525,
+      "importance_std": 0.0010506904575879328
+    },
+    {
+      "feature": "experienced_shock",
+      "importance_mean": 0.0030251607651511497,
+      "importance_std": 0.001023765070710516
+    }
+  ],
+  "classification_report": [
+    {
+      "class_or_average": "Improved",
+      "precision": 0.44272844272844275,
+      "recall": 0.40186915887850466,
+      "f1-score": 0.421310471524801,
+      "support": 856.0
+    },
+    {
+      "class_or_average": "Stayed the same",
+      "precision": 0.4656934306569343,
+      "recall": 0.28431372549019607,
+      "f1-score": 0.35307138904261204,
+      "support": 1122.0
+    },
+    {
+      "class_or_average": "Worsened",
+      "precision": 0.6384076667895319,
+      "recall": 0.7883477469276285,
+      "f1-score": 0.7054989816700611,
+      "support": 2197.0
+    },
+    {
+      "class_or_average": "accuracy",
+      "precision": 0.5736526946107784,
+      "recall": 0.5736526946107784,
+      "f1-score": 0.5736526946107784,
+      "support": 0.5736526946107784
+    },
+    {
+      "class_or_average": "macro avg",
+      "precision": 0.5156098467249697,
+      "recall": 0.4915102104321098,
+      "f1-score": 0.493293614079158,
+      "support": 4175.0
+    },
+    {
+      "class_or_average": "weighted avg",
+      "precision": 0.5518719090081985,
+      "recall": 0.5736526946107784,
+      "f1-score": 0.55251955086471,
+      "support": 4175.0
+    }
+  ]
+}
