@@ -1,8 +1,8 @@
 # DataSprint 2026 - FinAccess Financial Status Prediction
 
-Team Name: **Replace before submission**
+Team Name: **Provenance**
 
-Team Members: **Replace with full certificate names**
+Team Members: ** 1.Tait, Benjamin Lepilal 2.Riungu, Emmanuel Mugambi 3.Kimani, Peter Njau**
 
 ## Executive Summary
 
