@@ -2,7 +2,10 @@
 
 Team Name: **Provenance**
 
-Team Members: ** 1.Tait, Benjamin Lepilal 2.Riungu, Emmanuel Mugambi 3.Kimani, Peter Njau**
+Team Members:
+  - `Tait Benjamin Lepilal`
+  - `Riungu Emmanuel Mugambi`
+  - `Kimani Peter Njau`
 
 ## Executive Summary
 
